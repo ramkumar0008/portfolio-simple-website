@@ -1,0 +1,102 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+  font-family: "Young Serif", serif;
+}
+.container{
+    padding: 50px;
+    margin-top: 20px;
+    margin-right: 20px;
+    padding-top: 20px;
+    padding-right: 20px;
+}
+.section-one{
+    padding: 20px;
+    background-color: black;
+    color: white;
+    margin-top: 20px
+}
+.section-one__contact{
+    text-decoration: none;
+    margin-top: 10px;
+    margin-bottom: 10px; 
+    display: inline-block;
+    padding-top: 5px;
+    padding-bottom:5px;
+    background-color: orangered;
+    color: white;
+}
+.section-one__name{
+    height: 100px;
+}
+.section--one__role{
+    margin-top: 20px;
+    font-size: 30px;
+
+}
+.section-two,.section-three,.section-four,.section-five,.section,.six{
+    padding: 10px;
+    margin: 10px;
+}
+.section-two__desc,.section-three__desc,.section-four__desc,.section-five__desc,.section-six__desc{
+    padding: 10px;
+    margin: 10px;
+}
+.section-six{
+    background-color: black;
+    color: white;
+}
+.section-six__desc a{
+    background-color: black;
+    color: skyblue;
+
+}
+.section-three li,.section-four li{
+    list-style: none;
+
+}
+.section-five__desc li {
+    list-style: none;
+}
+.section-four,.section-five{
+    padding: 20px;
+    background-color: #6462fd;
+    color:white ;
+    display: inline-block;
+    border-radius: 10px;
+}
+.section-three{
+    border-radius: 10px;
+    background-color: yellow;
+    color: orange;
+    display: inline-block;
+    height: 200px;
+    width:200px  
+}
+.contact-form{
+   margin: top 20px;
+}
+.contact-form__input,.contact-form__textarea,.contact-form__submit{
+    margin-top: 10px;
+
+}
+.contact-form__input{
+    padding: 10px;
+    border-bottom: solid black 1px;
+    border: none;
+}
+.contact-form__textarea{
+    padding: 10px;
+    border-bottom: solid black 1px;
+    border: none;
+}
+.contact-form__submit{
+    padding: 10px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+    background-color: orangered;
+    border: none;
+}
